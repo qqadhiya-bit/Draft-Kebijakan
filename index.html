@@ -461,6 +461,15 @@ body.lk-open{overflow:hidden}
   #lkPick{grid-template-columns:1fr}
 }
 @media print{#lksheet,.nmark.lk{display:none!important}}
+
+@media (min-width:900px){
+.lk-main{scroll-snap-type:y proximity}
+.lk-main .lk-item{scroll-snap-align:start;scroll-margin-top:12px}
+.lk-cols{height:calc(100vh - 168px);min-height:380px}
+.lk-left,.lk-right{overflow-y:auto;overscroll-behavior:contain}
+.lk-draft .lk-clip,.lk-draft .lk-clip.cut:not(.all){max-height:none;overflow:visible;-webkit-mask-image:none;mask-image:none}
+.lk-draft .lk-more{display:none}
+}
 </style></head>
 <body class="ui-body clean-view">
 
