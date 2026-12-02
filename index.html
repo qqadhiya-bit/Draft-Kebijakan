@@ -2789,7 +2789,7 @@ window.__pbj={bk:bk,renumber:renumber,doc:doc,NOTES:function(){return NOTES}};
       if(rf.length){var s=el('select','lk-ref'),o=el('option','','+ Ambil dari referensi ('+rf.length+')');o.value='';s.appendChild(o);rf.forEach(function(v){var p=el('option','',v);p.value=v;s.appendChild(p);});
         s.addEventListener('change',function(){if(!s.value)return;ta.value=(ta.value?ta.value+'\n':'')+s.value;r.g.dasar=ta.value;s.value='';grow(ta);changed();});d.appendChild(s);}
       field(Rt,'Dasar acuan',d);
-      field(Rt,'Jawaban LKPP',area(r.g.jawab||'','Isi setelah ada jawaban…',function(v){r.g.jawab=v;}),'ans');
+      field(Rt,'Jawaban LKPP',area(r.g.jawab||'','',function(v){r.g.jawab=v;}),'ans');
       field(Rt,'Catatan rapat',area(r.g.catatan||'','Catatan untuk tim…',function(v){r.g.catatan=v;}),'memo');
       body_.appendChild(card);
     });
